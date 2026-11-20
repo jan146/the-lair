@@ -44,6 +44,7 @@ in
         dns = {
           domainNeeded = true;
           upstreams = ["9.9.9.9" "1.1.1.1" "8.8.8.8"];
+          hosts = [ "192.168.0.239 proxmox.internal" ];
           queryLogging = false;
           listeningMode = "BIND";
           interface = interfaces;
