@@ -45,6 +45,7 @@ in
     jellyfin-ffmpeg
     # Packages for handling music media
     shntool
+    cuetools
     flac
   ];
 
