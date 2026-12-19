@@ -1,0 +1,32 @@
+#!/bin/sh
+
+PATH_NIX="${HOME}/.nix"
+PATH_NIX_PROFILE="${HOME}/.nix-profile"
+PATH_NIX_PROFILE_ACTIVATION_SCRIPT="${PATH_NIX_PROFILE}/etc/profile.d/nix.sh"
+PATH_NIX_SHELL="${HOME}/the-lair/hosts/hpc/shell.nix"
+
+# Run nix-user-chroot
+if [ -z "${_NIX_ENTER_STAGE1}" ]; then
+    if ! command -v nix-user-chroot > /dev/null ; then
+        echo "You are missing nix-user-chroot" 1>&2
+        exit 1
+    fi
+    if [ "$SHLVL" -gt 10 ]; then
+        echo "Shell level greater than 10, exiting" 1>&2
+        exit 1
+    fi
+    export _NIX_ENTER_STAGE1="1"
+    nix-user-chroot "${PATH_NIX}" bash $0
+fi
+
+# Check if profile exists
+if ! [ -f "${PATH_NIX_PROFILE_ACTIVATION_SCRIPT}" ]; then
+    echo "Nix profile activation script does not exist: ${PATH_NIX_PROFILE_ACTIVATION_SCRIPT}" 1>&2
+    exit 1
+fi
+
+# Activate nix profile
+. "${PATH_NIX_PROFILE_ACTIVATION_SCRIPT}"
+
+# Spawn nix shell
+nix-shell --command zsh "${PATH_NIX_SHELL}"
