@@ -11,3 +11,6 @@ salloc2() {
 sinfo2() {
     sinfo -N -o "%9n | %9P | %9T | %6z | a/i/o/t=%13C | %06e/%07m | maxt=%11l | gres=%22G | reason=%6E | feat=%b"
 }
+sreset() {
+	unset $(env | grep --color=never SLURM | cut -d= -f1)
+}
