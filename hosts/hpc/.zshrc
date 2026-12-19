@@ -26,3 +26,6 @@ export LESSHISTFILE=/dev/null
 
 [[ -f "$HOME/.aliasrc" ]] && source "$HOME/.aliasrc"
 [[ -f "$HOME/.toolsrc" ]] && source "$HOME/.toolsrc"
+
+PATH_SLURM_TOOLS="${HOME}/the-lair/hosts/hpc/slurm_tools.sh"
+[[ -f "${PATH_SLURM_TOOLS}" ]] && source "${PATH_SLURM_TOOLS}"
