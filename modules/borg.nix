@@ -66,6 +66,10 @@ in
       ];
       repo = makeRepoUrl "userContainers";
     };
+    mc-server = defaultConfig // {
+      paths = "${config.hddDir}/./mc";
+      repo = makeRepoUrl "mc-server";
+    };
   };
   # https://gist.github.com/Zaczero/59055969dc71fda0548ca7da5acb18df
   # boot.kernelPatches = [{

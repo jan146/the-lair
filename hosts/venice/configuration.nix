@@ -51,6 +51,7 @@
       # ../../modules/freellmapi.nix
       ../../modules/dailytxt.nix
       ../../modules/borg-ui.nix
+      ../../modules/mc.nix
     ];
 
   # Use latest kernel
