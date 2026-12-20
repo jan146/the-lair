@@ -13,10 +13,6 @@
       url = "github:jan146/nvim";
       flake = false;
     };
-    packer = {
-      url = "github:wbthomason/packer.nvim";
-      flake = false;
-    };
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";

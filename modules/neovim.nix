@@ -15,7 +15,6 @@ in
   ];
   hjem.users.${config.username}.files = {
     ".config/nvim".source = inputs.nvim;
-    ".local/share/nvim/site/pack/packer/start/packer.nvim".source = inputs.packer;
   };
   hjem.users.root.files = {
     ".config/nvim".source = inputs.nvim;

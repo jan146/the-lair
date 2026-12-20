@@ -123,22 +123,6 @@
         "type": "github"
       }
     },
-    "packer": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1692903942,
-        "narHash": "sha256-fLM+ptjMd1YNoJQEI0vvr4sjaay7dfpaGhvWUy91d1M=",
-        "owner": "wbthomason",
-        "repo": "packer.nvim",
-        "rev": "ea0cc3c59f67c440c5ff0bbe4fb9420f4350b9a3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wbthomason",
-        "repo": "packer.nvim",
-        "type": "github"
-      }
-    },
     "quadlet-nix": {
       "locked": {
         "lastModified": 1793557434,
@@ -163,7 +147,6 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nvim": "nvim",
-        "packer": "packer",
         "quadlet-nix": "quadlet-nix"
       }
     }
