@@ -47,7 +47,7 @@
       ../../modules/borg.nix
       ../../modules/vaultwarden.nix
       ../../modules/forgejo.nix
-      ../../modules/suwayomi.nix
+      # ../../modules/suwayomi.nix
       # ../../modules/freellmapi.nix
       ../../modules/dailytxt.nix
       ../../modules/borg-ui.nix
