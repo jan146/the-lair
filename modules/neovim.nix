@@ -6,6 +6,7 @@ in
   environment.systemPackages = with pkgs; [
     neovim
 	ripgrep
+    tree-sitter
 	unzip
 	nodejs
 	python3

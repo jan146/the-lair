@@ -110,11 +110,11 @@
     "nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1792056436,
-        "narHash": "sha256-8iwd25m8atgusXyC+uo/jR96gpAac0KUijH8DEnbpoY=",
+        "lastModified": 1796390454,
+        "narHash": "sha256-cBgh02DSCgXLvnbht5qDcHS7ykCJed7mqtH1dG5oFd0=",
         "owner": "jan146",
         "repo": "nvim",
-        "rev": "d99bc2ef5c050428951cf6e0ab71eff8a8437cbe",
+        "rev": "71922377dd214747cf6bac8dcb84b4e6fd39f7eb",
         "type": "github"
       },
       "original": {
